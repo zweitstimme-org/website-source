@@ -9,7 +9,6 @@ hideMeta: true
 
 <div class="intro-card">
 <p>Wir sind ein Team von Wahlforscher:innen der Universität Mannheim, der Hertie School Berlin und der Universität Witten/Herdecke.</p>
-<p>Unser Ziel ist es, einem breiten Publikum wissenschaftlich fundierte Prognosen und Umfrageanalysen an die Hand zu geben – über Momentaufnahmen der Sonntagsfrage hinaus, mit klar kommunizierter Unsicherheit.</p>
 </div>
 
 <section class="team-section">
@@ -77,9 +76,5 @@ hideMeta: true
     </article>
   </div>
 </section>
-
-<div class="intro-card intro-card-muted">
-<p>Vorhersagen sind immer mit Unsicherheit behaftet. Deshalb ist es uns besonders wichtig, diese Unsicherheit eindeutig und verständlich zu kommunizieren – damit Journalist:innen, Expert:innen und Bürger:innen die tatsächliche Parteienunterstützung besser einschätzen können.</p>
-</div>
 
 </div>
