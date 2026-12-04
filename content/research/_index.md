@@ -2,6 +2,7 @@
 title: "Forschung"
 layout: "forschung"
 url: "/research/posts"
+description: "Transparente, peer-reviewed Wahlprognosemodelle – für Bundestag und Landtage."
 ---
 
 <div class="intro-card">

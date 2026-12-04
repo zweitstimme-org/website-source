@@ -5,9 +5,7 @@
   <header class="faq-hero">
     {{- partial "breadcrumbs.html" . }}
     <h1 class="faq-title">{{ $faq.title | default .Title }}</h1>
-    {{- with $faq.subtitle }}
-    <p class="faq-subtitle">{{ . }}</p>
-    {{- end }}
+    <p class="faq-subtitle">{{ $faq.subtitle }}</p>
 
     <div class="faq-search" role="search">
       <label class="visually-hidden" for="faq-search-input">{{ $faq.search_placeholder }}</label>
@@ -59,6 +57,18 @@
   </div>
 
   <p class="faq-empty" id="faq-empty" hidden>Keine Treffer. Versuchen Sie einen anderen Suchbegriff oder wählen Sie „Alle“.</p>
+
+  <aside class="faq-footer-cta">
+    <div>
+      <h2>Noch Fragen?</h2>
+      <p>Mehr zur Methode im Blog, zu Veröffentlichungen unter Forschung, oder lernen Sie das Team kennen.</p>
+    </div>
+    <div class="faq-footer-links">
+      <a href="/blog/posts/state-forecast-methodology/">Methodik</a>
+      <a href="/research/posts/">Forschung</a>
+      <a href="/team">Team</a>
+    </div>
+  </aside>
 </article>
 
 <script>

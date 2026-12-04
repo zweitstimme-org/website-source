@@ -1,14 +1,10 @@
 {{- define "main" }}
 
-<article class="research-page">
-<header class="hub-hero">
+<header class="page-header">
   {{- partial "breadcrumbs.html" . }}
-  {{- with .Params.kicker }}
-  <p class="hub-kicker">{{ . }}</p>
-  {{- end }}
-  <h1 class="hub-title">{{ .Title }}</h1>
-  {{- with .Description }}
-  <p class="hub-subtitle">{{ . | markdownify }}</p>
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">{{ .Description | markdownify }}</div>
   {{- end }}
 </header>
 
@@ -66,6 +62,5 @@
   </article>
   {{- end }}
 </section>
-</article>
 
 {{- end }}

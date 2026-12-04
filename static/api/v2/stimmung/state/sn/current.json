@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-03T06:04:48",
+  "generated_at": "2026-12-04T06:03:23",
   "election": {
     "id": "sn_2029-10-21",
     "name": "Landtagswahl Sachsen",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "parties": {
       "CDU/CSU": 20.7,
       "AfD": 40.8,
@@ -79,5 +79,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-04"
 }
