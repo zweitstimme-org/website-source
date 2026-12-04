@@ -6050,9 +6050,9 @@ document.addEventListener('DOMContentLoaded', function() {
       return;
     }
     
-    // Columns stay fixed for this Land across pagination.
+    // Drop a party column when every row on this page is missing it.
     await ensurePartyOrderLoaded();
-    const displayParties = orderPartiesForDisplay(Array.from(partyKeysInPolls(stateAllPolls)), {
+    const displayParties = orderPartiesForDisplay(Array.from(partyKeysInPolls(pagePolls)), {
       stateCode: stateCodeMap[currentStateName] || null
     });
     updateStateTableHeader(displayParties);
@@ -9442,9 +9442,9 @@ document.addEventListener('DOMContentLoaded', function() {
       return;
     }
     
-    // Columns stay fixed for the Bundestag list across pagination.
+    // Drop a party column when every row on this page is missing it.
     await ensurePartyOrderLoaded();
-    const displayParties = orderPartiesForDisplay(Array.from(partyKeysInPolls(allPolls)), { scope: 'federal' });
+    const displayParties = orderPartiesForDisplay(Array.from(partyKeysInPolls(pagePolls)), { scope: 'federal' });
     updateTableHeader(displayParties);
     applyPollTableCols('poll-table', displayParties.length);
     
