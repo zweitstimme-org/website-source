@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-05T06:03:48",
+  "generated_at": "2026-12-06T06:03:43",
   "election": {
     "id": "ni_2027-09-26",
     "name": "Landtagswahl Niedersachsen",
@@ -10,7 +10,7 @@
     "date_is_estimated": false
   },
   "data": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-06",
     "parties": {
       "CDU/CSU": 21.1,
       "AfD": 21,
@@ -26,13 +26,13 @@
       "Sonstige": 6.8
     },
     "uncertainty_low": {
-      "CDU/CSU": 19.9,
-      "AfD": 19.8,
-      "SPD": 25.7,
-      "GRÜNE": 13.8,
-      "LINKE": 3.9,
+      "CDU/CSU": 19.8,
+      "AfD": 19.7,
+      "SPD": 25.6,
+      "GRÜNE": 13.7,
+      "LINKE": 3.8,
       "BSW": null,
-      "FDP": 2.9,
+      "FDP": 2.8,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
@@ -40,13 +40,13 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 22.3,
-      "AfD": 22.2,
-      "SPD": 28.1,
-      "GRÜNE": 16.2,
-      "LINKE": 6.3,
+      "CDU/CSU": 22.4,
+      "AfD": 22.3,
+      "SPD": 28.2,
+      "GRÜNE": 16.3,
+      "LINKE": 6.4,
       "BSW": null,
-      "FDP": 5.3,
+      "FDP": 5.4,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
@@ -77,5 +77,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-05"
+  "as_of": "2026-12-06"
 }
