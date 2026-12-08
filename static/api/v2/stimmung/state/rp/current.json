@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-07T06:03:41",
+  "generated_at": "2026-12-08T06:03:25",
   "election": {
     "id": "rp_2031-04-20",
     "name": "Landtagswahl Rheinland-Pfalz",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "parties": {
       "CDU/CSU": 28.1,
       "AfD": 23.2,
@@ -26,28 +26,28 @@
       "Sonstige": 9.4
     },
     "uncertainty_low": {
-      "CDU/CSU": 25.4,
-      "AfD": 20.5,
-      "SPD": 17.6,
-      "GRÜNE": 8,
-      "LINKE": 2.3,
+      "CDU/CSU": 25.3,
+      "AfD": 20.4,
+      "SPD": 17.5,
+      "GRÜNE": 7.9,
+      "LINKE": 2.2,
       "BSW": null,
       "FDP": null,
-      "FW": 0.6,
+      "FW": 0.5,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 30.8,
-      "AfD": 25.9,
-      "SPD": 23,
-      "GRÜNE": 13.4,
-      "LINKE": 7.7,
+      "CDU/CSU": 30.9,
+      "AfD": 26,
+      "SPD": 23.1,
+      "GRÜNE": 13.5,
+      "LINKE": 7.8,
       "BSW": null,
       "FDP": null,
-      "FW": 6,
+      "FW": 6.1,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
@@ -77,5 +77,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-07"
+  "as_of": "2026-12-08"
 }
