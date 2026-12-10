@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-09T06:03:26",
+  "generated_at": "2026-12-10T06:03:47",
   "election": {
     "id": "bb_2029-10-21",
     "name": "Landtagswahl Brandenburg",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "parties": {
       "CDU/CSU": 9.2,
       "AfD": 39.8,
@@ -26,12 +26,12 @@
       "Sonstige": 8
     },
     "uncertainty_low": {
-      "CDU/CSU": 6.8,
-      "AfD": 37.4,
-      "SPD": 17.7,
-      "GRÜNE": 4.5,
-      "LINKE": 6.8,
-      "BSW": 4.4,
+      "CDU/CSU": 6.7,
+      "AfD": 37.3,
+      "SPD": 17.6,
+      "GRÜNE": 4.4,
+      "LINKE": 6.7,
+      "BSW": 4.3,
       "FDP": null,
       "FW": null,
       "SSW": null,
@@ -40,12 +40,12 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 11.6,
-      "AfD": 42.2,
-      "SPD": 22.5,
-      "GRÜNE": 9.3,
-      "LINKE": 11.6,
-      "BSW": 9.2,
+      "CDU/CSU": 11.7,
+      "AfD": 42.3,
+      "SPD": 22.6,
+      "GRÜNE": 9.4,
+      "LINKE": 11.7,
+      "BSW": 9.3,
       "FDP": null,
       "FW": null,
       "SSW": null,
@@ -77,5 +77,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-09"
+  "as_of": "2026-12-10"
 }

@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-09T06:03:21",
+  "generated_at": "2026-12-10T06:03:43",
   "election": {
     "id": "by_2028-10-15",
     "name": "Landtagswahl Bayern",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "parties": {
       "CDU/CSU": 36.5,
       "AfD": 20,
@@ -26,28 +26,28 @@
       "Sonstige": 4
     },
     "uncertainty_low": {
-      "CDU/CSU": 35.2,
-      "AfD": 18.7,
-      "SPD": 5.5,
-      "GRÜNE": 12.7,
-      "LINKE": 2.4,
-      "BSW": 1.4,
-      "FDP": 0.7,
-      "FW": 9,
+      "CDU/CSU": 35.1,
+      "AfD": 18.6,
+      "SPD": 5.4,
+      "GRÜNE": 12.6,
+      "LINKE": 2.3,
+      "BSW": 1.3,
+      "FDP": 0.6,
+      "FW": 8.9,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 37.8,
-      "AfD": 21.3,
-      "SPD": 8.1,
-      "GRÜNE": 15.3,
-      "LINKE": 5,
-      "BSW": 4,
-      "FDP": 3.3,
-      "FW": 11.6,
+      "CDU/CSU": 37.9,
+      "AfD": 21.4,
+      "SPD": 8.2,
+      "GRÜNE": 15.4,
+      "LINKE": 5.1,
+      "BSW": 4.1,
+      "FDP": 3.4,
+      "FW": 11.7,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
@@ -79,5 +79,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-09"
+  "as_of": "2026-12-10"
 }
