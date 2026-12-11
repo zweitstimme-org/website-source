@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-10T06:04:04",
+  "generated_at": "2026-12-11T06:04:28",
   "election": {
     "id": "th_2029-10-21",
     "name": "Landtagswahl Thüringen",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "parties": {
       "CDU/CSU": 18.1,
       "AfD": 40.7,
@@ -26,12 +26,12 @@
       "Sonstige": 7.2
     },
     "uncertainty_low": {
-      "CDU/CSU": 17.1,
-      "AfD": 39.7,
-      "SPD": 7,
-      "GRÜNE": 3,
-      "LINKE": 15.2,
-      "BSW": 4.8,
+      "CDU/CSU": 17,
+      "AfD": 39.6,
+      "SPD": 6.9,
+      "GRÜNE": 2.9,
+      "LINKE": 15.1,
+      "BSW": 4.7,
       "FDP": null,
       "FW": null,
       "SSW": null,
@@ -40,12 +40,12 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 19.1,
-      "AfD": 41.7,
-      "SPD": 9,
-      "GRÜNE": 5,
-      "LINKE": 17.2,
-      "BSW": 6.8,
+      "CDU/CSU": 19.2,
+      "AfD": 41.8,
+      "SPD": 9.1,
+      "GRÜNE": 5.1,
+      "LINKE": 17.3,
+      "BSW": 6.9,
       "FDP": null,
       "FW": null,
       "SSW": null,
@@ -77,5 +77,5 @@
       "Sonstige": -0.2
     }
   },
-  "as_of": "2026-12-10"
+  "as_of": "2026-12-11"
 }

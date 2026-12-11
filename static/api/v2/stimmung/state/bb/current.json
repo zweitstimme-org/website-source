@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-10T06:03:47",
+  "generated_at": "2026-12-11T06:04:07",
   "election": {
     "id": "bb_2029-10-21",
     "name": "Landtagswahl Brandenburg",
@@ -10,28 +10,28 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "parties": {
-      "CDU/CSU": 9.2,
-      "AfD": 39.8,
-      "SPD": 20.1,
-      "GRÜNE": 6.9,
-      "LINKE": 9.2,
-      "BSW": 6.8,
+      "CDU/CSU": 10.8,
+      "AfD": 38.2,
+      "SPD": 22.7,
+      "GRÜNE": 7,
+      "LINKE": 9.9,
+      "BSW": 4.3,
       "FDP": null,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
-      "Sonstige": 8
+      "Sonstige": 7.1
     },
     "uncertainty_low": {
-      "CDU/CSU": 6.7,
+      "CDU/CSU": 9.9,
       "AfD": 37.3,
-      "SPD": 17.6,
-      "GRÜNE": 4.4,
-      "LINKE": 6.7,
-      "BSW": 4.3,
+      "SPD": 21.8,
+      "GRÜNE": 6.1,
+      "LINKE": 9,
+      "BSW": 3.4,
       "FDP": null,
       "FW": null,
       "SSW": null,
@@ -41,11 +41,11 @@
     },
     "uncertainty_high": {
       "CDU/CSU": 11.7,
-      "AfD": 42.3,
-      "SPD": 22.6,
-      "GRÜNE": 9.4,
-      "LINKE": 11.7,
-      "BSW": 9.3,
+      "AfD": 39.1,
+      "SPD": 23.6,
+      "GRÜNE": 7.9,
+      "LINKE": 10.8,
+      "BSW": 5.2,
       "FDP": null,
       "FW": null,
       "SSW": null,
@@ -63,19 +63,19 @@
     ],
     "note": "Kalman latent support for this calendar day (filled on days without a new poll).",
     "trends": {
-      "CDU/CSU": 0,
-      "AfD": 0,
-      "SPD": 0,
+      "CDU/CSU": 0.2,
+      "AfD": -0.2,
+      "SPD": 0.4,
       "GRÜNE": 0,
-      "LINKE": 0,
-      "BSW": 0,
+      "LINKE": 0.1,
+      "BSW": -0.4,
       "FDP": null,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
-      "Sonstige": 0
+      "Sonstige": -0.1
     }
   },
-  "as_of": "2026-12-10"
+  "as_of": "2026-12-11"
 }
