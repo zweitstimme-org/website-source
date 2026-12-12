@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-11T06:04:26",
+  "generated_at": "2026-12-12T06:04:03",
   "election": {
     "id": "sh_2027-04-18",
     "name": "Landtagswahl Schleswig-Holstein",
@@ -10,7 +10,7 @@
     "date_is_estimated": false
   },
   "data": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "parties": {
       "CDU/CSU": 32.3,
       "AfD": 16.2,
@@ -26,29 +26,29 @@
       "Sonstige": 4
     },
     "uncertainty_low": {
-      "CDU/CSU": 30.6,
-      "AfD": 14.5,
-      "SPD": 11.5,
-      "GRÜNE": 17,
-      "LINKE": 3.6,
+      "CDU/CSU": 30.5,
+      "AfD": 14.4,
+      "SPD": 11.4,
+      "GRÜNE": 16.9,
+      "LINKE": 3.5,
       "BSW": null,
-      "FDP": 2.6,
+      "FDP": 2.5,
       "FW": null,
-      "SSW": 4.3,
+      "SSW": 4.2,
       "PIRATEN": null,
       "REP": null,
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 34,
-      "AfD": 17.9,
-      "SPD": 14.9,
-      "GRÜNE": 20.4,
-      "LINKE": 7,
+      "CDU/CSU": 34.1,
+      "AfD": 18,
+      "SPD": 15,
+      "GRÜNE": 20.5,
+      "LINKE": 7.1,
       "BSW": null,
-      "FDP": 6,
+      "FDP": 6.1,
       "FW": null,
-      "SSW": 7.7,
+      "SSW": 7.8,
       "PIRATEN": null,
       "REP": null,
       "Sonstige": null
@@ -64,8 +64,8 @@
     ],
     "note": "Kalman latent support for this calendar day (filled on days without a new poll).",
     "trends": {
-      "CDU/CSU": 0.2,
-      "AfD": -0.1,
+      "CDU/CSU": 0.1,
+      "AfD": 0,
       "SPD": -0.1,
       "GRÜNE": 0,
       "LINKE": 0,
@@ -78,5 +78,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-11"
+  "as_of": "2026-12-12"
 }
