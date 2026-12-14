@@ -15,18 +15,18 @@
       "Sonstige": 6.4
     },
     "trends": {
-      "CDU/CSU": 0,
-      "AfD": 0.3,
-      "SPD": -0.7,
+      "CDU/CSU": 0.1,
+      "AfD": 0.2,
+      "SPD": -0.6,
       "GRÜNE": 0.5,
       "LINKE": 0.1,
-      "BSW": 0,
-      "FDP": -0.2,
+      "BSW": -0.1,
+      "FDP": -0.3,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
-      "Sonstige": 0
+      "Sonstige": 0.1
     },
     "active_parties": ["CDU/CSU", "AfD", "SPD", "GRÜNE", "LINKE", "BSW", "FDP"],
     "polls_used": 2710,
@@ -34,7 +34,7 @@
       "start": "2016-12-16",
       "end": "2026-12-10"
     },
-    "last_update": "2026-12-13T06:03:53"
+    "last_update": "2026-12-14T06:03:34"
   },
   "states": {
     "BW": {
@@ -72,7 +72,7 @@
         "start": "2017-03-09",
         "end": "2026-10-15"
       },
-      "last_update": "2026-12-13T06:03:56"
+      "last_update": "2026-12-14T06:03:37"
     },
     "BY": {
       "current_support": {
@@ -109,7 +109,7 @@
         "start": "2017-01-11",
         "end": "2026-11-14"
       },
-      "last_update": "2026-12-13T06:03:59"
+      "last_update": "2026-12-14T06:03:39"
     },
     "BE": {
       "current_support": {
@@ -146,7 +146,7 @@
         "start": "2017-01-30",
         "end": "2026-12-02"
       },
-      "last_update": "2026-12-13T06:04:02"
+      "last_update": "2026-12-14T06:03:41"
     },
     "BB": {
       "current_support": {
@@ -183,7 +183,7 @@
         "start": "2017-01-18",
         "end": "2026-12-09"
       },
-      "last_update": "2026-12-13T06:04:04"
+      "last_update": "2026-12-14T06:03:43"
     },
     "HB": {
       "current_support": {
@@ -220,7 +220,7 @@
         "start": "2017-01-19",
         "end": "2026-08-19"
       },
-      "last_update": "2026-12-13T06:04:05"
+      "last_update": "2026-12-14T06:03:43"
     },
     "HH": {
       "current_support": {
@@ -257,7 +257,7 @@
         "start": "2018-03-07",
         "end": "2026-09-30"
       },
-      "last_update": "2026-12-13T06:04:07"
+      "last_update": "2026-12-14T06:03:45"
     },
     "HE": {
       "current_support": {
@@ -294,7 +294,7 @@
         "start": "2017-01-12",
         "end": "2026-10-27"
       },
-      "last_update": "2026-12-13T06:04:09"
+      "last_update": "2026-12-14T06:03:46"
     },
     "MV": {
       "current_support": {
@@ -331,7 +331,7 @@
         "start": "2017-01-19",
         "end": "2026-10-29"
       },
-      "last_update": "2026-12-13T06:04:10"
+      "last_update": "2026-12-14T06:03:47"
     },
     "NI": {
       "current_support": {
@@ -368,7 +368,7 @@
         "start": "2017-01-20",
         "end": "2026-11-19"
       },
-      "last_update": "2026-12-13T06:04:12"
+      "last_update": "2026-12-14T06:03:48"
     },
     "NW": {
       "current_support": {
@@ -405,13 +405,13 @@
         "start": "2017-01-27",
         "end": "2026-11-15"
       },
-      "last_update": "2026-12-13T06:04:14"
+      "last_update": "2026-12-14T06:03:50"
     },
     "RP": {
       "current_support": {
         "CDU/CSU": 28.1,
         "AfD": 23.2,
-        "SPD": 20.3,
+        "SPD": 20.2,
         "GRÜNE": 10.7,
         "LINKE": 5,
         "BSW": null,
@@ -420,7 +420,7 @@
         "SSW": null,
         "PIRATEN": null,
         "REP": null,
-        "Sonstige": 9.4
+        "Sonstige": 9.5
       },
       "trends": {
         "CDU/CSU": 0,
@@ -437,12 +437,12 @@
         "Sonstige": 0
       },
       "active_parties": ["CDU/CSU", "AfD", "SPD", "GRÜNE", "LINKE", "FW"],
-      "polls_used": 69,
+      "polls_used": 68,
       "date_range": {
-        "start": "2016-12-15",
+        "start": "2016-12-23",
         "end": "2026-08-20"
       },
-      "last_update": "2026-12-13T06:04:16"
+      "last_update": "2026-12-14T06:03:51"
     },
     "SL": {
       "current_support": {
@@ -479,7 +479,7 @@
         "start": "2017-01-13",
         "end": "2026-11-04"
       },
-      "last_update": "2026-12-13T06:04:18"
+      "last_update": "2026-12-14T06:03:52"
     },
     "SN": {
       "current_support": {
@@ -516,7 +516,7 @@
         "start": "2017-06-22",
         "end": "2026-11-11"
       },
-      "last_update": "2026-12-13T06:04:20"
+      "last_update": "2026-12-14T06:03:53"
     },
     "ST": {
       "current_support": {
@@ -553,7 +553,7 @@
         "start": "2017-06-22",
         "end": "2026-09-03"
       },
-      "last_update": "2026-12-13T06:04:21"
+      "last_update": "2026-12-14T06:03:54"
     },
     "SH": {
       "current_support": {
@@ -590,7 +590,7 @@
         "start": "2017-03-16",
         "end": "2026-12-03"
       },
-      "last_update": "2026-12-13T06:04:23"
+      "last_update": "2026-12-14T06:03:55"
     },
     "TH": {
       "current_support": {
@@ -627,8 +627,8 @@
         "start": "2017-04-14",
         "end": "2026-12-04"
       },
-      "last_update": "2026-12-13T06:04:25"
+      "last_update": "2026-12-14T06:03:57"
     }
   },
-  "last_update": "2026-12-13T06:04:25"
+  "last_update": "2026-12-14T06:03:57"
 }
