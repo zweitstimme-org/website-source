@@ -27,6 +27,18 @@ a:not(.entry-header h2 a):not(.post-title a):not(.footer a):not(.post-content a)
     text-decoration: underline;
 }
 
+/* —— Forschung: same column and hero as the other section pages —— */
+.main:has(.research-page) {
+    max-width: calc(1040px + var(--gap) * 2);
+}
+
+.research-page > .hub-hero {
+    position: static;
+    width: auto;
+    z-index: auto;
+    background: transparent;
+}
+
 /* —— Forschung: overview + paper cards with journal covers —— */
 .research-overview {
     margin-bottom: 2.5rem;
