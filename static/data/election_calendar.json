@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T06:03:49",
+    "last_updated": "2026-12-16T06:03:23",
     "source": "website-pipeline/data/election_calendar.json",
     "forecast_window_days": 90
   },
