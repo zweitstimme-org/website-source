@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-16T06:03:03",
+  "generated_at": "2026-12-17T06:03:11",
   "election": {
     "id": "bb_2029-10-21",
     "name": "Landtagswahl Brandenburg",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "parties": {
       "CDU/CSU": 10.8,
       "AfD": 38.2,
@@ -67,15 +67,15 @@
       "AfD": -0.1,
       "SPD": 0.2,
       "GRÜNE": 0,
-      "LINKE": 0.1,
+      "LINKE": 0,
       "BSW": -0.2,
       "FDP": null,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
-      "Sonstige": -0.1
+      "Sonstige": 0
     }
   },
-  "as_of": "2026-12-16"
+  "as_of": "2026-12-17"
 }
