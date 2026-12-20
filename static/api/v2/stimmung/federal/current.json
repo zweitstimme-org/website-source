@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-19T06:02:53",
+  "generated_at": "2026-12-20T06:03:33",
   "election": {
     "id": "bund_2029-02-25",
     "name": "Bundestagswahl",
@@ -10,29 +10,29 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "parties": {
-      "CDU/CSU": 19.5,
-      "AfD": 28.4,
-      "SPD": 14.3,
-      "GRÜNE": 14.9,
-      "LINKE": 10,
+      "CDU/CSU": 19.7,
+      "AfD": 28.6,
+      "SPD": 13.9,
+      "GRÜNE": 15.3,
+      "LINKE": 10.3,
       "BSW": 3,
-      "FDP": 3.7,
+      "FDP": 3.5,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
-      "Sonstige": 6.2
+      "Sonstige": 5.7
     },
     "uncertainty_low": {
-      "CDU/CSU": 18.7,
-      "AfD": 27.6,
-      "SPD": 13.5,
-      "GRÜNE": 14.1,
-      "LINKE": 9.2,
+      "CDU/CSU": 18.9,
+      "AfD": 27.8,
+      "SPD": 13.1,
+      "GRÜNE": 14.5,
+      "LINKE": 9.5,
       "BSW": 2.2,
-      "FDP": 2.9,
+      "FDP": 2.7,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
@@ -40,13 +40,13 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 20.3,
-      "AfD": 29.2,
-      "SPD": 15.1,
-      "GRÜNE": 15.7,
-      "LINKE": 10.8,
+      "CDU/CSU": 20.5,
+      "AfD": 29.4,
+      "SPD": 14.7,
+      "GRÜNE": 16.1,
+      "LINKE": 11.1,
       "BSW": 3.8,
-      "FDP": 4.5,
+      "FDP": 4.3,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
@@ -64,19 +64,19 @@
     ],
     "note": "Kalman latent support for this calendar day (filled on days without a new poll).",
     "trends": {
-      "CDU/CSU": -0.7,
-      "AfD": 0.7,
-      "SPD": 0.2,
-      "GRÜNE": -0.4,
-      "LINKE": 0,
+      "CDU/CSU": -0.6,
+      "AfD": 0.9,
+      "SPD": -0.1,
+      "GRÜNE": 0,
+      "LINKE": 0.3,
       "BSW": 0.4,
-      "FDP": -0.1,
+      "FDP": -0.3,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
-      "Sonstige": -0.1
+      "Sonstige": -0.6
     }
   },
-  "as_of": "2026-12-19"
+  "as_of": "2026-12-20"
 }
