@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-20T06:03:59",
+  "generated_at": "2026-12-21T06:03:40",
   "election": {
     "id": "sh_2027-04-18",
     "name": "Landtagswahl Schleswig-Holstein",
@@ -10,7 +10,7 @@
     "date_is_estimated": false
   },
   "data": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "parties": {
       "CDU/CSU": 32.3,
       "AfD": 16.2,
@@ -26,29 +26,29 @@
       "Sonstige": 4
     },
     "uncertainty_low": {
-      "CDU/CSU": 30.4,
-      "AfD": 14.3,
-      "SPD": 11.3,
-      "GRÜNE": 16.8,
-      "LINKE": 3.4,
+      "CDU/CSU": 30.3,
+      "AfD": 14.2,
+      "SPD": 11.2,
+      "GRÜNE": 16.7,
+      "LINKE": 3.3,
       "BSW": null,
-      "FDP": 2.4,
+      "FDP": 2.3,
       "FW": null,
-      "SSW": 4.1,
+      "SSW": 4,
       "PIRATEN": null,
       "REP": null,
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 34.2,
-      "AfD": 18.1,
-      "SPD": 15.1,
-      "GRÜNE": 20.6,
-      "LINKE": 7.2,
+      "CDU/CSU": 34.3,
+      "AfD": 18.2,
+      "SPD": 15.2,
+      "GRÜNE": 20.7,
+      "LINKE": 7.3,
       "BSW": null,
-      "FDP": 6.2,
+      "FDP": 6.3,
       "FW": null,
-      "SSW": 7.9,
+      "SSW": 8,
       "PIRATEN": null,
       "REP": null,
       "Sonstige": null
@@ -78,5 +78,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-20"
+  "as_of": "2026-12-21"
 }
