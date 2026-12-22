@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-21T06:03:22",
+  "generated_at": "2026-12-22T06:03:10",
   "election": {
     "id": "bw_2031-04-20",
     "name": "Landtagswahl Baden-Württemberg",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "parties": {
       "CDU/CSU": 23.2,
       "AfD": 22.9,
@@ -26,13 +26,13 @@
       "Sonstige": 7.1
     },
     "uncertainty_low": {
-      "CDU/CSU": 20.8,
-      "AfD": 20.5,
-      "SPD": 4.5,
-      "GRÜNE": 27.6,
-      "LINKE": 3.5,
+      "CDU/CSU": 20.7,
+      "AfD": 20.4,
+      "SPD": 4.4,
+      "GRÜNE": 27.5,
+      "LINKE": 3.4,
       "BSW": null,
-      "FDP": 1.6,
+      "FDP": 1.5,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
@@ -40,13 +40,13 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 25.6,
-      "AfD": 25.3,
-      "SPD": 9.3,
-      "GRÜNE": 32.4,
-      "LINKE": 8.3,
+      "CDU/CSU": 25.7,
+      "AfD": 25.4,
+      "SPD": 9.4,
+      "GRÜNE": 32.5,
+      "LINKE": 8.4,
       "BSW": null,
-      "FDP": 6.4,
+      "FDP": 6.5,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
@@ -77,5 +77,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-21"
+  "as_of": "2026-12-22"
 }

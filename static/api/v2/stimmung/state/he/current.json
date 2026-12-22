@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-21T06:03:31",
+  "generated_at": "2026-12-22T06:03:21",
   "election": {
     "id": "he_2028-10-15",
     "name": "Landtagswahl Hessen",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "parties": {
       "CDU/CSU": 25.2,
       "AfD": 23,
@@ -26,28 +26,28 @@
       "Sonstige": 6.9
     },
     "uncertainty_low": {
-      "CDU/CSU": 22.9,
-      "AfD": 20.7,
-      "SPD": 12.7,
-      "GRÜNE": 13.6,
-      "LINKE": 4.7,
+      "CDU/CSU": 22.8,
+      "AfD": 20.6,
+      "SPD": 12.6,
+      "GRÜNE": 13.5,
+      "LINKE": 4.6,
       "BSW": null,
-      "FDP": 1.7,
-      "FW": 0.7,
+      "FDP": 1.6,
+      "FW": 0.6,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 27.5,
-      "AfD": 25.3,
-      "SPD": 17.3,
-      "GRÜNE": 18.2,
-      "LINKE": 9.3,
+      "CDU/CSU": 27.6,
+      "AfD": 25.4,
+      "SPD": 17.4,
+      "GRÜNE": 18.3,
+      "LINKE": 9.4,
       "BSW": null,
-      "FDP": 6.3,
-      "FW": 5.3,
+      "FDP": 6.4,
+      "FW": 5.4,
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
@@ -78,5 +78,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-21"
+  "as_of": "2026-12-22"
 }

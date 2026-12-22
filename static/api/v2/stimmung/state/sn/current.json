@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-21T06:03:38",
+  "generated_at": "2026-12-22T06:03:30",
   "election": {
     "id": "sn_2029-10-21",
     "name": "Landtagswahl Sachsen",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "parties": {
       "CDU/CSU": 20.7,
       "AfD": 40.8,
@@ -26,12 +26,12 @@
       "Sonstige": 5.6
     },
     "uncertainty_low": {
-      "CDU/CSU": 18.9,
-      "AfD": 39,
-      "SPD": 5,
-      "GRÜNE": 4.2,
-      "LINKE": 7.3,
-      "BSW": 6.1,
+      "CDU/CSU": 18.8,
+      "AfD": 38.9,
+      "SPD": 4.9,
+      "GRÜNE": 4.1,
+      "LINKE": 7.2,
+      "BSW": 6,
       "FDP": 0,
       "FW": 0,
       "SSW": null,
@@ -40,12 +40,12 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 22.5,
-      "AfD": 42.6,
-      "SPD": 8.6,
-      "GRÜNE": 7.8,
-      "LINKE": 10.9,
-      "BSW": 9.7,
+      "CDU/CSU": 22.6,
+      "AfD": 42.7,
+      "SPD": 8.7,
+      "GRÜNE": 7.9,
+      "LINKE": 11,
+      "BSW": 9.8,
       "FDP": 5,
       "FW": 5.9,
       "SSW": null,
@@ -79,5 +79,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-21"
+  "as_of": "2026-12-22"
 }
