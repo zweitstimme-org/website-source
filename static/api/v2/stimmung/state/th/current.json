@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-22T06:03:34",
+  "generated_at": "2026-12-23T06:03:49",
   "election": {
     "id": "th_2029-10-21",
     "name": "Landtagswahl Thüringen",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "parties": {
       "CDU/CSU": 18.1,
       "AfD": 40.7,
@@ -77,5 +77,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-22"
+  "as_of": "2026-12-23"
 }

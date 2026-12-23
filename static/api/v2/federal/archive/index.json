@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-22T06:05:02Z",
+  "generated_at": "2026-12-23T06:05:27Z",
   "description": "Archived federal forecasts after election day. District forecasts are linked as `districts` when archived. Only elections archived by the pipeline from now on (no backfill).",
   "forecasts": []
 }
