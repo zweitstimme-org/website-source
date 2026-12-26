@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-25T06:03:18",
+  "generated_at": "2026-12-26T06:03:58",
   "election": {
     "id": "st_2031-10-19",
     "name": "Landtagswahl Sachsen-Anhalt",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "parties": {
       "CDU/CSU": 22.6,
       "AfD": 41.6,
@@ -26,12 +26,12 @@
       "Sonstige": 3.3
     },
     "uncertainty_low": {
-      "CDU/CSU": 19.6,
-      "AfD": 38.6,
-      "SPD": 5.2,
-      "GRÜNE": 2.7,
-      "LINKE": 8.9,
-      "BSW": 0.9,
+      "CDU/CSU": 19.5,
+      "AfD": 38.5,
+      "SPD": 5.1,
+      "GRÜNE": 2.6,
+      "LINKE": 8.8,
+      "BSW": 0.8,
       "FDP": 0,
       "FW": null,
       "SSW": null,
@@ -40,13 +40,13 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 25.6,
-      "AfD": 44.6,
-      "SPD": 11.2,
-      "GRÜNE": 8.7,
-      "LINKE": 14.9,
-      "BSW": 6.9,
-      "FDP": 5.8,
+      "CDU/CSU": 25.7,
+      "AfD": 44.7,
+      "SPD": 11.3,
+      "GRÜNE": 8.8,
+      "LINKE": 15,
+      "BSW": 7,
+      "FDP": 5.9,
       "FW": null,
       "SSW": null,
       "PIRATEN": null,
@@ -78,5 +78,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-25"
+  "as_of": "2026-12-26"
 }
