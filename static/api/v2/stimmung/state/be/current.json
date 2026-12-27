@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-26T06:03:39",
+  "generated_at": "2026-12-27T06:02:50",
   "election": {
     "id": "be_2031-10-19",
     "name": "Landtagswahl Berlin",
@@ -10,7 +10,7 @@
     "date_is_estimated": true
   },
   "data": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "parties": {
       "CDU/CSU": 18.7,
       "AfD": 18.7,
@@ -66,7 +66,7 @@
     "trends": {
       "CDU/CSU": 0.1,
       "AfD": 0.2,
-      "SPD": -0.3,
+      "SPD": -0.2,
       "GRÜNE": -0.3,
       "LINKE": 0.1,
       "BSW": -0.1,
@@ -75,8 +75,8 @@
       "SSW": null,
       "PIRATEN": null,
       "REP": null,
-      "Sonstige": 0.3
+      "Sonstige": 0.2
     }
   },
-  "as_of": "2026-12-26"
+  "as_of": "2026-12-27"
 }
