@@ -1,6 +1,6 @@
 {
   "api_version": "v2",
-  "generated_at": "2026-12-31T06:03:25",
+  "generated_at": "2027-01-01T06:03:14",
   "election": {
     "id": "hb_2027-05-30",
     "name": "Landtagswahl Bremen",
@@ -10,7 +10,7 @@
     "date_is_estimated": false
   },
   "data": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "parties": {
       "CDU/CSU": 21.8,
       "AfD": 17.3,
@@ -26,11 +26,11 @@
       "Sonstige": 6.3
     },
     "uncertainty_low": {
-      "CDU/CSU": 19.2,
-      "AfD": 14.7,
-      "SPD": 18.1,
-      "GRÜNE": 12.9,
-      "LINKE": 11.7,
+      "CDU/CSU": 19.1,
+      "AfD": 14.6,
+      "SPD": 18,
+      "GRÜNE": 12.8,
+      "LINKE": 11.6,
       "BSW": null,
       "FDP": 1.4,
       "FW": null,
@@ -40,11 +40,11 @@
       "Sonstige": null
     },
     "uncertainty_high": {
-      "CDU/CSU": 24.4,
-      "AfD": 19.9,
-      "SPD": 23.3,
-      "GRÜNE": 18.1,
-      "LINKE": 16.9,
+      "CDU/CSU": 24.5,
+      "AfD": 20,
+      "SPD": 23.4,
+      "GRÜNE": 18.2,
+      "LINKE": 17,
       "BSW": null,
       "FDP": 6.8,
       "FW": null,
@@ -77,5 +77,5 @@
       "Sonstige": 0
     }
   },
-  "as_of": "2026-12-31"
+  "as_of": "2027-01-01"
 }
