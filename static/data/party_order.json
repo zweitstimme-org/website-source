@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_update": "2027-01-01T06:03:30",
+    "last_update": "2027-01-02T06:03:45",
     "source": "data/last_election_results.json (+ state-election-results.csv fallback)",
     "note": "Bars/tables/forecasts: parties ordered by last-election vote share; Sonstige always far right when shown."
   },
